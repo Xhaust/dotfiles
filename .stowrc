@@ -1,0 +1,5 @@
+--target=..
+--ignore=\.git
+--ignore=\.stfolder
+--ignore=README\.md
+--ignore=\.stowrc
