@@ -37,3 +37,6 @@ export NVM_DIR="$HOME/.nvm"
 
 # setup bin path
 export PATH="$HOME/.local/bin:$PATH"
+
+# NPM global bin (added by Qwen Code installer)
+export PATH="$HOME/.npm-global/bin:$PATH"
