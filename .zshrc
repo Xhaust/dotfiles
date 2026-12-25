@@ -40,3 +40,6 @@ export PATH="$HOME/.local/bin:$PATH"
 
 # NPM global bin (added by Qwen Code installer)
 export PATH="$HOME/.npm-global/bin:$PATH"
+
+# Add Neovim to system PATH
+export PATH="$PATH:/opt/nvim/"
